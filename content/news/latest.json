@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-08T23:30:04.689Z",
+  "generatedAt": "2026-12-10T02:56:13.247Z",
   "method": "automated primary-source sync; 12 relevant items retained",
   "items": [
+    {
+      "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+      "source": "NIST News",
+      "publishedAt": "2026-12-09",
+      "href": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "signal": "Map the change to assurance profiles, evidence requirements, and release-gate policy before the next material agent update.",
+      "tags": [
+        "standards",
+        "platform change"
+      ]
+    },
     {
       "title": "New Chip-Based ‘Tape Measure’ for Light Could Revolutionize Mobile Timekeeping and Enhance National Security",
       "source": "NIST News",
@@ -116,17 +127,6 @@
       "signal": "Convert the reported technique into a sealed adversarial scenario and verify capability containment under composed faults.",
       "tags": [
         "security"
-      ]
-    },
-    {
-      "title": "OWASP GenAI Security Project Expands AI Security Frameworks Ahead of RSA 2026, Celebrates Continued Sponsor Support",
-      "source": "OWASP GenAI Security Project",
-      "publishedAt": "2026-03-18",
-      "href": "https://genai.owasp.org/2026/03/17/owasp-genai-security-project-expands-ai-security-frameworks-ahead-of-rsa-2026-celebrates-continued-sponsor-support/",
-      "signal": "Map the change to assurance profiles, evidence requirements, and release-gate policy before the next material agent update.",
-      "tags": [
-        "security",
-        "standards"
       ]
     }
   ]
