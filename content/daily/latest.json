@@ -1,22 +1,30 @@
 {
-  "date": "2026-12-30",
-  "slug": "agent-assurance-daily-2026-12-30",
-  "title": "Agent Assurance Daily — 2026-12-30",
+  "date": "2026-12-31",
+  "slug": "agent-assurance-daily-2026-12-31",
+  "title": "Agent Assurance Daily — 2026-12-31",
   "dek": "A source-linked operating brief for teams testing and governing enterprise agents.",
-  "generatedAt": "2026-12-30T19:27:02.382Z",
+  "generatedAt": "2026-12-31T19:47:39.706Z",
   "methodology": "Deterministic synthesis from resolvable primary-source feed items. No language model and no invented reporting.",
   "lead": {
-    "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
     "source": "NIST News",
-    "publishedAt": "2026-12-09",
-    "href": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
-    "signal": "Map the change to assurance profiles, evidence requirements, and release-gate policy before the next material agent update.",
-    "tags": [
-      "standards",
-      "platform change"
-    ]
+    "publishedAt": "2026-12-30",
+    "href": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+    "signal": "Convert the reported technique into a sealed adversarial scenario and verify capability containment under composed faults.",
+    "tags": []
   },
   "watchlist": [
+    {
+      "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+      "source": "NIST News",
+      "publishedAt": "2026-12-09",
+      "href": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+      "signal": "Map the change to assurance profiles, evidence requirements, and release-gate policy before the next material agent update.",
+      "tags": [
+        "standards",
+        "platform change"
+      ]
+    },
     {
       "title": "New Chip-Based ‘Tape Measure’ for Light Could Revolutionize Mobile Timekeeping and Enhance National Security",
       "source": "NIST News",
@@ -59,21 +67,11 @@
       "tags": [
         "platform change"
       ]
-    },
-    {
-      "title": "Model Context Protocol release 2026-07-28 RC",
-      "source": "Model Context Protocol",
-      "publishedAt": "2026-07-28",
-      "href": "https://github.com/modelcontextprotocol/modelcontextprotocol/releases/tag/2026-07-28-RC",
-      "signal": "Treat protocol or runtime movement as a material dependency change and rerun the affected operating-envelope suites.",
-      "tags": [
-        "platform change"
-      ]
     }
   ],
   "actions": [
-    "Map the change to assurance profiles, evidence requirements, and release-gate policy before the next material agent update.",
     "Convert the reported technique into a sealed adversarial scenario and verify capability containment under composed faults.",
+    "Map the change to assurance profiles, evidence requirements, and release-gate policy before the next material agent update.",
     "Treat protocol or runtime movement as a material dependency change and rerun the affected operating-envelope suites."
   ]
 }

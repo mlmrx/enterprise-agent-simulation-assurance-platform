@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-30T19:27:02.382Z",
+  "generatedAt": "2026-12-31T19:47:39.706Z",
   "method": "automated primary-source sync; 12 relevant items retained",
   "items": [
+    {
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "source": "NIST News",
+      "publishedAt": "2026-12-30",
+      "href": "https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography",
+      "signal": "Convert the reported technique into a sealed adversarial scenario and verify capability containment under composed faults.",
+      "tags": []
+    },
     {
       "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
       "source": "NIST News",
@@ -117,16 +125,6 @@
       "tags": [
         "security",
         "agents"
-      ]
-    },
-    {
-      "title": "OWASP GenAI Exploit Round-up Report Q1 2026",
-      "source": "OWASP GenAI Security Project",
-      "publishedAt": "2026-04-15",
-      "href": "https://genai.owasp.org/2026/04/14/owasp-genai-exploit-round-up-report-q1-2026/",
-      "signal": "Convert the reported technique into a sealed adversarial scenario and verify capability containment under composed faults.",
-      "tags": [
-        "security"
       ]
     }
   ]
